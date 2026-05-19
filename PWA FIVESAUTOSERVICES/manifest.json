@@ -1,0 +1,18 @@
+{
+  "name": "FivesAuto Services",
+  "short_name": "Retours",
+  "description": "Scanner de retours pièces auto",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1a2035",
+  "theme_color": "#1a2035",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
